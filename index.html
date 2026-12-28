@@ -1,0 +1,1076 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080807">
+    <meta name="description" content="Denyong Creative Studio — Videography, Photography, Website Development, and Graphic Design.">
+
+    <title>Denyong Creative Studio</title>
+
+    <link rel="icon" href="assets/logo-denyong.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --black: #080807;
+            --dark: #10100e;
+            --gold: #c5a45e;
+            --gold-light: #e0c98f;
+            --white: #f4f0e6;
+            --gray: #99958c;
+            --line: rgba(197,164,94,.23);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--black);
+            color: var(--white);
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1240px;
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            height: 95px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .logo img {
+            width: 55px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .logo-name {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 3px;
+        }
+
+        .logo-name small {
+            display: block;
+            color: var(--gold);
+            font-size: 8px;
+            letter-spacing: 3px;
+            margin-top: 3px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 38px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #c1bdb3;
+            transition: .3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .contact-link {
+            border: 1px solid var(--gold);
+            padding: 12px 20px;
+            color: var(--gold) !important;
+        }
+
+        .contact-link:hover {
+            background: var(--gold);
+            color: #080807 !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 690px;
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 55px;
+            padding-top: 70px;
+            padding-bottom: 90px;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-size: 10px;
+            letter-spacing: 4px;
+            margin-bottom: 28px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(52px, 6vw, 82px);
+            line-height: 1.13;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+
+        .hero h1 em {
+            color: var(--gold-light);
+            font-weight: 400;
+        }
+
+        .hero-description {
+            max-width: 460px;
+            color: var(--gray);
+            font-size: 14px;
+            line-height: 2;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .gold-button {
+            display: inline-block;
+            padding: 15px 25px;
+            background: var(--gold);
+            color: #111;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: .3s;
+        }
+
+        .gold-button:hover {
+            background: var(--gold-light);
+        }
+
+        .simple-link {
+            color: var(--white);
+            font-size: 11px;
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 7px;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 430px;
+            border: 1px solid var(--line);
+            padding: 30px;
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 480px;
+            object-fit: contain;
+        }
+
+        .hero-image::after {
+            content: "CREATIVE STUDIO / EST.";
+            position: absolute;
+            bottom: 15px;
+            right: 20px;
+            color: var(--gold);
+            font-size: 8px;
+            letter-spacing: 3px;
+        }
+
+        /* INTRODUCTION */
+
+        .about {
+            padding: 120px 0;
+            border-top: 1px solid rgba(255,255,255,.08);
+        }
+
+        .section-label {
+            color: var(--gold);
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-bottom: 35px;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .about h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(35px, 4vw, 54px);
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .about h2 em {
+            color: var(--gold-light);
+        }
+
+        .about-text {
+            color: var(--gray);
+            font-size: 13px;
+            line-height: 2;
+            padding-top: 10px;
+        }
+
+        .about-text p {
+            margin-bottom: 22px;
+        }
+
+        /* SERVICES */
+
+        .services {
+            padding: 110px 0;
+            background: #10100e;
+        }
+
+        .section-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            margin-bottom: 60px;
+            gap: 25px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-size: 52px;
+        }
+
+        .section-heading h2 em {
+            color: var(--gold-light);
+        }
+
+        .section-heading p {
+            max-width: 350px;
+            font-size: 12px;
+            color: var(--gray);
+        }
+
+        .service-list {
+            border-top: 1px solid var(--line);
+        }
+
+        .service-item {
+            display: grid;
+            grid-template-columns: 70px 1fr 1fr 30px;
+            gap: 25px;
+            align-items: center;
+            padding: 32px 10px;
+            border-bottom: 1px solid var(--line);
+            transition: .3s;
+        }
+
+        .service-item:hover {
+            background: rgba(197,164,94,.045);
+            padding-left: 20px;
+        }
+
+        .service-number {
+            color: var(--gold);
+            font-size: 12px;
+        }
+
+        .service-item h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            font-weight: 400;
+        }
+
+        .service-item p {
+            font-size: 12px;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        .service-arrow {
+            color: var(--gold);
+            font-size: 20px;
+        }
+
+        /* PHILOSOPHY */
+
+        .philosophy {
+            padding: 145px 0;
+            text-align: center;
+        }
+
+        .philosophy h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(36px, 5vw, 65px);
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .philosophy h2 em {
+            color: var(--gold-light);
+        }
+
+        .philosophy p {
+            color: var(--gray);
+            font-size: 12px;
+            margin-top: 25px;
+            letter-spacing: 1px;
+        }
+
+        /* PROCESS */
+
+        .process {
+            padding: 100px 0;
+            background: #10100e;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 35px;
+            margin-top: 60px;
+        }
+
+        .process-item {
+            border-top: 1px solid var(--gold);
+            padding-top: 25px;
+        }
+
+        .process-item span {
+            color: var(--gold);
+            font-size: 11px;
+        }
+
+        .process-item h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            font-weight: 400;
+            margin: 20px 0 12px;
+        }
+
+        .process-item p {
+            font-size: 12px;
+            color: var(--gray);
+            line-height: 1.9;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            padding: 130px 0;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 75px);
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .contact h2 em {
+            color: var(--gold-light);
+        }
+
+        .contact p {
+            font-size: 13px;
+            color: var(--gray);
+            margin-bottom: 35px;
+        }
+
+        .instagram-button {
+            display: inline-block;
+            border: 1px solid var(--gold);
+            padding: 16px 30px;
+            color: var(--gold-light);
+            font-size: 11px;
+            letter-spacing: 2px;
+            transition: .3s;
+        }
+
+        .instagram-button:hover {
+            background: var(--gold);
+            color: #080807;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid var(--line);
+            padding: 35px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-logo {
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        .footer-logo span {
+            display: block;
+            font-size: 8px;
+            color: var(--gold);
+            margin-top: 4px;
+            letter-spacing: 3px;
+        }
+
+        footer p,
+        footer a {
+            color: var(--gray);
+            font-size: 10px;
+        }
+
+        footer a:hover {
+            color: var(--gold);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 850px) {
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .hero-image {
+                min-height: 350px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .service-item {
+                grid-template-columns: 40px 1fr 30px;
+            }
+
+            .service-item p {
+                grid-column: 2;
+            }
+
+            .service-arrow {
+                grid-column: 3;
+                grid-row: 1;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 650px) {
+            .container {
+                width: 90%;
+            }
+
+            header {
+                height: 80px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: #10100e;
+                padding: 30px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 25px;
+                z-index: 10;
+                border-bottom: 1px solid var(--line);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero {
+                padding-top: 65px;
+                min-height: auto;
+            }
+
+            .hero h1 {
+                font-size: 55px;
+            }
+
+            .hero-image {
+                min-height: 270px;
+                padding: 15px;
+            }
+
+            .about,
+            .services,
+            .process {
+                padding: 80px 0;
+            }
+
+            .section-heading {
+                display: block;
+            }
+
+            .section-heading h2 {
+                font-size: 42px;
+                margin-bottom: 15px;
+            }
+
+            .service-item {
+                grid-template-columns: 30px 1fr 20px;
+                gap: 12px;
+                padding: 25px 0;
+            }
+
+            .service-item h3 {
+                font-size: 21px;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px 20px;
+            }
+
+            .philosophy {
+                padding: 90px 0;
+            }
+
+            .contact {
+                padding: 90px 0;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <div class="container navigation">
+
+            <a href="#home" class="logo">
+                <img src="assets/logo-denyong.webp" alt="Denyong Logo">
+
+                <div class="logo-name">
+                    DENYONG
+                    <small>CREATIVE STUDIO</small>
+                </div>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Our Process</a></li>
+                <li>
+                    <a class="contact-link"
+                       href="https://www.instagram.com/denyong_creative/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Contact ↗
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="container hero" id="home">
+
+            <div>
+                <div class="eyebrow">
+                    CREATIVE DIRECTION / VISUAL / DIGITAL
+                </div>
+
+                <h1>
+                    Creativity<br>
+                    with <em>purpose.</em>
+                </h1>
+
+                <p class="hero-description">
+                    We create visual experiences and digital solutions
+                    that help businesses, brands, and individuals
+                    communicate their ideas with clarity and character.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="https://www.instagram.com/denyong_creative/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="gold-button">
+                        START A PROJECT ↗
+                    </a>
+
+                    <a href="#services" class="simple-link">
+                        Explore our services ↓
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/logo-denyong.webp"
+                     alt="Denyong Creative Studio Logo">
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about" id="about">
+
+            <div class="container">
+
+                <div class="section-label">
+                    A LITTLE ABOUT US
+                </div>
+
+                <div class="about-content">
+
+                    <h2>
+                        We believe good ideas deserve
+                        <em>good execution.</em>
+                    </h2>
+
+                    <div class="about-text">
+
+                        <p>
+                            Denyong Creative Studio is a creative and
+                            digital service studio focused on visual
+                            communication and digital development.
+                        </p>
+
+                        <p>
+                            From photography and videography to graphic
+                            design and website development, we work
+                            across different creative disciplines to
+                            bring ideas into something people can see,
+                            experience, and remember.
+                        </p>
+
+                        <p>
+                            Every project starts with understanding
+                            what you need and finding the right way
+                            to make it happen.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+
+        <section class="services" id="services">
+
+            <div class="container">
+
+                <div class="section-label">
+                    WHAT WE DO
+                </div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        Our <em>Services.</em>
+                    </h2>
+
+                    <p>
+                        Different creative disciplines.
+                        One commitment to quality and detail.
+                    </p>
+
+                </div>
+
+                <div class="service-list">
+
+                    <div class="service-item">
+
+                        <span class="service-number">01</span>
+
+                        <h3>Videography</h3>
+
+                        <p>
+                            Promotional videos, event documentation,
+                            brand videos, and social media content.
+                        </p>
+
+                        <span class="service-arrow">↗</span>
+
+                    </div>
+
+
+                    <div class="service-item">
+
+                        <span class="service-number">02</span>
+
+                        <h3>Photography</h3>
+
+                        <p>
+                            Product photography, portraits,
+                            event coverage, and commercial photography.
+                        </p>
+
+                        <span class="service-arrow">↗</span>
+
+                    </div>
+
+
+                    <div class="service-item">
+
+                        <span class="service-number">03</span>
+
+                        <h3>Website Development</h3>
+
+                        <p>
+                            Business websites, personal portfolios,
+                            landing pages, and responsive web experiences.
+                        </p>
+
+                        <span class="service-arrow">↗</span>
+
+                    </div>
+
+
+                    <div class="service-item">
+
+                        <span class="service-number">04</span>
+
+                        <h3>Graphic Design</h3>
+
+                        <p>
+                            Posters, flyers, brochures, promotional
+                            materials, and visual brand communication.
+                        </p>
+
+                        <span class="service-arrow">↗</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CREATIVE PHILOSOPHY -->
+
+        <section class="philosophy">
+
+            <div class="container">
+
+                <div class="section-label">
+                    OUR PHILOSOPHY
+                </div>
+
+                <h2>
+                    Not just making things look good.<br>
+                    Making them <em>mean something.</em>
+                </h2>
+
+                <p>
+                    THOUGHTFUL IDEAS. MEANINGFUL EXECUTION.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- WORK PROCESS -->
+
+        <section class="process" id="process">
+
+            <div class="container">
+
+                <div class="section-label">
+                    HOW WE WORK
+                </div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        Simple. Clear. <em>Creative.</em>
+                    </h2>
+
+                    <p>
+                        A straightforward process from the first
+                        conversation to the final delivery.
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+                    <div class="process-item">
+
+                        <span>01 / DISCOVERY</span>
+
+                        <h3>Let's Talk</h3>
+
+                        <p>
+                            We start by understanding your ideas,
+                            goals, and project requirements.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-item">
+
+                        <span>02 / PLANNING</span>
+
+                        <h3>Find the Direction</h3>
+
+                        <p>
+                            We discuss the creative approach,
+                            timeline, and project details.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-item">
+
+                        <span>03 / EXECUTION</span>
+
+                        <h3>Make It Happen</h3>
+
+                        <p>
+                            We bring the concept to life with
+                            attention to detail and quality.
+                        </p>
+
+                    </div>
+
+
+                    <div class="process-item">
+
+                        <span>04 / DELIVERY</span>
+
+                        <h3>Final Result</h3>
+
+                        <p>
+                            We review the work and deliver
+                            the completed project.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact" id="contact">
+
+            <div class="container">
+
+                <div class="section-label">
+                    HAVE A PROJECT IN MIND?
+                </div>
+
+                <h2>
+                    Let's create<br>
+                    something <em>meaningful.</em>
+                </h2>
+
+                <p>
+                    Have an idea, a business, or a project
+                    that needs a creative touch?
+                </p>
+
+                <a href="https://www.instagram.com/denyong_creative/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="instagram-button">
+
+                    LET'S TALK ON INSTAGRAM ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div class="footer-logo">
+                DENYONG
+                <span>CREATIVE STUDIO</span>
+            </div>
+
+            <p>
+                Creative Direction · Visual Production · Digital Experience
+            </p>
+
+            <a href="https://www.instagram.com/denyong_creative/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                INSTAGRAM ↗
+
+            </a>
+
+            <p>
+                © <span id="year"></span> Denyong Creative Studio.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const menuButton = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuButton.addEventListener('click', function () {
+
+            const isOpen = navLinks.classList.toggle('active');
+
+            menuButton.setAttribute('aria-expanded', isOpen);
+
+            menuButton.textContent = isOpen ? '✕' : '☰';
+
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+
+            link.addEventListener('click', function () {
+
+                navLinks.classList.remove('active');
+
+                menuButton.setAttribute('aria-expanded', 'false');
+
+                menuButton.textContent = '☰';
+
+            });
+
+        });
+
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
